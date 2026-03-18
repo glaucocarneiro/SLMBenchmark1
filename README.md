@@ -22,3 +22,13 @@ We evaluated a total of 11 language models obtained from the [Hugging Face](http
 
 We used the dataset provided by the K-QA Benchmark project, which contains 201 question–answer pairs. The dataset is publicly available at:  
 [K-QA Benchmark Dataset](https://github.com/Itaymanes/K-QA/blob/main/dataset/questions_w_answers.jsonl)
+
+# Evaluation
+
+We used a Python-based evaluation script ("avaliacao_local_20260120_1336_per.py") to assess the performance of the selected models. The script is publicly available at:  
+[Evaluation Script](https://github.com/glaucocarneiro/SLMBenchmark1/blob/main/avaliacao_local_20260120_1336_per.py)
+
+The evaluation was conducted using the following metrics:
+
+- **Hallucination Rate Metric**: measures the frequency at which the model generates incorrect or non-factual information not supported by the reference data.
+- **Comprehensiveness Metric**: evaluates how completely the model’s response covers the expected information in the reference answer.
