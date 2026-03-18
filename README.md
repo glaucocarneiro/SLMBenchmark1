@@ -33,10 +33,13 @@ The evaluation was conducted using the following metrics:
 - **Hallucination Rate Metric**: measures the frequency at which the model generates incorrect or non-factual information not supported by the reference data.
 - **Comprehensiveness Metric**: evaluates how completely the model’s response covers the expected information in the reference answer.
 
+# Local Assessment Environment
+
+For the inference pipeline, we employed the llama.cpp server tool (version 6992), utilizing the llama-server backend to load and execute the models in the GGUF (GPT-Generated Unified Format) ecosystem.
+
 # Results
 
 The evaluation results are publicly available at:  
 [SLMBenchmark1](https://github.com/glaucocarneiro/SLMBenchmark1/tree/main/Results)
-
 
 
