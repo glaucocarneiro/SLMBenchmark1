@@ -28,8 +28,8 @@ We used the dataset provided by the K-QA Benchmark project, which contains 201 q
 We used a Python-based evaluation script ("avaliacao_local_20260120_1336_per.py") to assess the performance of the selected models. The script is publicly available at:  
 [Evaluation Script](https://github.com/glaucocarneiro/SLMBenchmark1/blob/main/avaliacao_local_20260120_1336_per.py)
 
-Additional evaluation packages are available in the K-QA repository at:  
-[K-QA Evaluation Package](https://github.com/Itaymanes/K-QA/tree/main/evaluation)
+The additional evaluation packages (metrics and utilities) are available in the K-QA repository at:  
+[K-QA Evaluation Repository](https://github.com/Itaymanes/K-QA/tree/main/evaluation)
 
 The evaluation was conducted using the following metrics:
 
