@@ -63,7 +63,8 @@ For the inference pipeline, we employed the llama.cpp server tool (version 6992)
 
 # Results
 
-The evaluation results are publicly available at:  
-[SLMBenchmark1](https://github.com/glaucocarneiro/SLMBenchmark1/tree/main/Results). Access the folder of results for each of the models and look for the file "macro_results.json" that contains the metric results.
+The evaluation results are publicly available at:  [SLMBenchmark1](https://github.com/glaucocarneiro/SLMBenchmark1/tree/main/Results). 
+
+Access the folder of results for each of the models and look for the file "macro_results.json" that contains the metric results.
 
 
