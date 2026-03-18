@@ -47,7 +47,7 @@ For the inference pipeline, we employed the llama.cpp server tool (version 6992)
 
 - **Step 2**: Execute the Model Evaluation Script by running the command:
 
-python3 avaliacao_local_20260120_1336_per.py \
+  python3 avaliacao_local_20260120_1336_per.py \
   --result_file resultados_mistral.json \
   --version exp_local_mistral_GPU_GEMINI \
   --dataset_file dataset/questions_w_answers.jsonl \
