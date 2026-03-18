@@ -18,4 +18,7 @@ We evaluated a total of 11 language models obtained from the [Hugging Face](http
 | Med-Alpaca-2-7b    | Medical          | [View Model](https://huggingface.co/mradermacher/Med-Alpaca-2-7b-chat-GGUF) |
 | MedGemma-1.5-4b    | Medical          | [View Model](https://huggingface.co/unsloth/medgemma-1.5-4b-it-GGUF) |
 
+# Dataset
 
+We used the dataset provided by the K-QA Benchmark project, which contains 201 question–answer pairs. The dataset is publicly available at:  
+[K-QA Benchmark Dataset](https://github.com/Itaymanes/K-QA/blob/main/dataset/questions_w_answers.jsonl)
