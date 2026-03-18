@@ -32,3 +32,11 @@ The evaluation was conducted using the following metrics:
 
 - **Hallucination Rate Metric**: measures the frequency at which the model generates incorrect or non-factual information not supported by the reference data.
 - **Comprehensiveness Metric**: evaluates how completely the model’s response covers the expected information in the reference answer.
+
+# Results
+
+The evaluation results are publicly available at:  
+[SLMBenchmark1](https://github.com/glaucocarneiro/SLMBenchmark1/tree/main/Results)
+
+
+
