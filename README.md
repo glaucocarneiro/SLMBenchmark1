@@ -45,6 +45,21 @@ For the inference pipeline, we employed the llama.cpp server tool (version 6992)
   --port 8080 \
   -ngl 999
 
+- **Step 2**: Execute the Model Evaluation Script by running the command:
+
+python3 avaliacao_local_20260120_1336_per.py \
+  --result_file resultados_mistral.json \
+  --version exp_local_mistral_GPU_GEMINI \
+  --dataset_file dataset/questions_w_answers.jsonl \
+  --llama_base_url http://localhost:8080 \
+  --llama_model mistral-7b_GPU_GEMINI \
+  --temperature 0.0 \
+  --timeout 600 \
+  --max_tokens 256 \
+  --max_concurrency 4 \
+  --gemini_api_key AIzaSyDs8RNh4qmQj5YH9AnwaiBKjYS8ny_g4-U
+  
+
 
 # Results
 
