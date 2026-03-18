@@ -37,6 +37,15 @@ The evaluation was conducted using the following metrics:
 
 For the inference pipeline, we employed the llama.cpp server tool (version 6992), utilizing the llama-server backend to load and execute the models in the GGUF (GPT-Generated Unified Format) ecosystem.
 
+- **Step 1**: Load the Response Generator Model by executing the command:
+
+  ~/llama.cpp/build/bin/llama-server \
+  -m /home/marcelo-west/Modelos/Validar/Mistral-7B-Instruct-v0.3.Q8_0.gguf \
+  -c 8192 \
+  --port 8080 \
+  -ngl 999
+
+
 # Results
 
 The evaluation results are publicly available at:  
