@@ -48,7 +48,7 @@ For the inference pipeline, we employed the llama.cpp server tool (version 6992)
 - **Step 1**: Load the Response Generator Model by executing the command:
 
   ~/llama.cpp/build/bin/llama-server \
-  -m /home/marcelo-west/Modelos/Validar/Mistral-7B-Instruct-v0.3.Q8_0.gguf \
+  -m /home/marcelo-west/Modelos/Validar/Qwen3-4B-Instruct-2507-IQ2_S-2.34bpw.gguf \
   -c 8192 \
   --port 8080 \
   -ngl 999
@@ -57,10 +57,10 @@ For the inference pipeline, we employed the llama.cpp server tool (version 6992)
 
   python3 avaliacao_local_20260120_1336_per.py \
   --result_file resultados_mistral.json \
-  --version exp_local_mistral_GPU_GEMINI \
+  --version exp_local_gpt-5.6-luna \
   --dataset_file dataset/questions_w_answers.jsonl \
   --llama_base_url http://localhost:8080 \
-  --llama_model mistral-7b_GPU_GEMINI \
+  --llama_model mistral-7b_gpt-5.6-sol \
   --temperature 0.0 \
   --timeout 600 \
   --max_tokens 256 \
