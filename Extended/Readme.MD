@@ -4,24 +4,24 @@ We evaluated a total of 16 language models variants obtained from the [Hugging F
 
 # Models Selected 
 
-| Family | ID | Variant | Category | Link |
-|---|:---:|---|---|---|
-| **Qwen3-4B-Instruct-2507** | 1 | `Qwen3-4B-Instruct-2507-IQ2_S-2.34bpw.gguf` | General-Purpose | [View Model](https://huggingface.co/byteshape/Qwen3-4B-Instruct-2507-GGUF) |
-| | 2 | `Qwen3-4B-Instruct-2507-Q3_K_S-3.45bpw.gguf` | General-Purpose | [View Model](https://huggingface.co/byteshape/Qwen3-4B-Instruct-2507-GGUF) |
-| | 3 | `Qwen3-4B-Instruct-2507-Q4_K_S-4.31bpw.gguf` | General-Purpose | [View Model](https://huggingface.co/byteshape/Qwen3-4B-Instruct-2507-GGUF) |
-| | 4 | `Qwen3-4B-Instruct-2507-Q5_K_S-4.74bpw.gguf` | General-Purpose | [View Model](https://huggingface.co/byteshape/Qwen3-4B-Instruct-2507-GGUF) |
-| **HuatuoGPT-o1-7B** | 5 | `HuatuoGPT-o1-7B.Q4_K_M.gguf` | Medical | [View Model](https://huggingface.co/QuantFactory/HuatuoGPT-o1-7B-GGUF) |
-| | 6 | `HuatuoGPT-o1-7B.Q5_K_M.gguf` | Medical | [View Model](https://huggingface.co/QuantFactory/HuatuoGPT-o1-7B-GGUF) |
-| | 7 | `HuatuoGPT-o1-7B.Q6_K.gguf` | Medical | [View Model](https://huggingface.co/QuantFactory/HuatuoGPT-o1-7B-GGUF) |
-| | 8 | `HuatuoGPT-o1-7B.Q8_0.gguf` | Medical | [View Model](https://huggingface.co/QuantFactory/HuatuoGPT-o1-7B-GGUF) |
-| **medgemma-1.5-4b-it** | 9 | `medgemma-1.5-4b-it-UD-Q4_K_XL.gguf` | Medical | [View Model](https://huggingface.co/unsloth/medgemma-1.5-4b-it-GGUF) |
-| | 10 | `medgemma-1.5-4b-it-UD-Q5_K_XL.gguf` | Medical | [View Model](https://huggingface.co/unsloth/medgemma-1.5-4b-it-GGUF) |
-| | 11 | `medgemma-1.5-4b-it-UD-Q6_K_XL.gguf` | Medical | [View Model](https://huggingface.co/unsloth/medgemma-1.5-4b-it-GGUF) |
-| | 12 | `medgemma-1.5-4b-it-Q8_0.gguf` | Medical | [View Model](https://huggingface.co/unsloth/medgemma-1.5-4b-it-GGUF) |
-| **Meta-Llama-3-8B** | 13 | `Meta-Llama-3-8B-Instruct.Q4_K_M.gguf` | General-Purpose | [View Model](https://huggingface.co/QuantFactory/Meta-Llama-3-8B-Instruct-GGUF) |
-| | 14 | `Meta-Llama-3-8B-Instruct.Q5_K_M.gguf` | General-Purpose | [View Model](https://huggingface.co/QuantFactory/Meta-Llama-3-8B-Instruct-GGUF) |
-| | 15 | `Meta-Llama-3-8B-Instruct.Q6_K.gguf` | General-Purpose | [View Model](https://huggingface.co/QuantFactory/Meta-Llama-3-8B-Instruct-GGUF) |
-| | 16 | `Meta-Llama-3-8B-Instruct.Q8_0.gguf` | General-Purpose | [View Model](https://huggingface.co/QuantFactory/Meta-Llama-3-8B-Instruct-GGUF) |
+| ID | Family | Variant | Category | Link |
+|:---:|---|---|---|---|
+| 1 | **Qwen3-4B-Instruct-2507** | `Qwen3-4B-Instruct-2507-IQ2_S-2.34bpw.gguf` | General-Purpose | [View Model](https://huggingface.co/byteshape/Qwen3-4B-Instruct-2507-GGUF) |
+| 2 | | `Qwen3-4B-Instruct-2507-Q3_K_S-3.45bpw.gguf` | General-Purpose | [View Model](https://huggingface.co/byteshape/Qwen3-4B-Instruct-2507-GGUF) |
+| 3 | | `Qwen3-4B-Instruct-2507-Q4_K_S-4.31bpw.gguf` | General-Purpose | [View Model](https://huggingface.co/byteshape/Qwen3-4B-Instruct-2507-GGUF) |
+| 4 | | `Qwen3-4B-Instruct-2507-Q5_K_S-4.74bpw.gguf` | General-Purpose | [View Model](https://huggingface.co/byteshape/Qwen3-4B-Instruct-2507-GGUF) |
+| 5 | **HuatuoGPT-o1-7B** | `HuatuoGPT-o1-7B.Q4_K_M.gguf` | Medical | [View Model](https://huggingface.co/QuantFactory/HuatuoGPT-o1-7B-GGUF) |
+| 6 | | `HuatuoGPT-o1-7B.Q5_K_M.gguf` | Medical | [View Model](https://huggingface.co/QuantFactory/HuatuoGPT-o1-7B-GGUF) |
+| 7 | | `HuatuoGPT-o1-7B.Q6_K.gguf` | Medical | [View Model](https://huggingface.co/QuantFactory/HuatuoGPT-o1-7B-GGUF) |
+| 8 | | `HuatuoGPT-o1-7B.Q8_0.gguf` | Medical | [View Model](https://huggingface.co/QuantFactory/HuatuoGPT-o1-7B-GGUF) |
+| 9 | **medgemma-1.5-4b-it** | `medgemma-1.5-4b-it-UD-Q4_K_XL.gguf` | Medical | [View Model](https://huggingface.co/unsloth/medgemma-1.5-4b-it-GGUF) |
+| 10 | | `medgemma-1.5-4b-it-UD-Q5_K_XL.gguf` | Medical | [View Model](https://huggingface.co/unsloth/medgemma-1.5-4b-it-GGUF) |
+| 11 | | `medgemma-1.5-4b-it-UD-Q6_K_XL.gguf` | Medical | [View Model](https://huggingface.co/unsloth/medgemma-1.5-4b-it-GGUF) |
+| 12 | | `medgemma-1.5-4b-it-Q8_0.gguf` | Medical | [View Model](https://huggingface.co/unsloth/medgemma-1.5-4b-it-GGUF) |
+| 13 | **Meta-Llama-3-8B** | `Meta-Llama-3-8B-Instruct.Q4_K_M.gguf` | General-Purpose | [View Model](https://huggingface.co/QuantFactory/Meta-Llama-3-8B-Instruct-GGUF) |
+| 14 | | `Meta-Llama-3-8B-Instruct.Q5_K_M.gguf` | General-Purpose | [View Model](https://huggingface.co/QuantFactory/Meta-Llama-3-8B-Instruct-GGUF) |
+| 15 | | `Meta-Llama-3-8B-Instruct.Q6_K.gguf` | General-Purpose | [View Model](https://huggingface.co/QuantFactory/Meta-Llama-3-8B-Instruct-GGUF) |
+| 16 | | `Meta-Llama-3-8B-Instruct.Q8_0.gguf` | General-Purpose | [View Model](https://huggingface.co/QuantFactory/Meta-Llama-3-8B-Instruct-GGUF) |
 
 # Dataset
 
