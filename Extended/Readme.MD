@@ -30,7 +30,7 @@ We used the dataset provided by the K-QA Benchmark project, which contains 201 q
 
 # Evaluation
 
-We used a Python-based evaluation script ("avaliacao_local_20260120_1336_per.py") to assess the performance of the selected models. The script is publicly available at:  
+We used a Python-based evaluation script ("avaliacao_local_20260120_1336_per.py") to assess the performance of the selected variants. The script is publicly available at:  
 [Evaluation Script](https://github.com/glaucocarneiro/SLMBenchmark1/blob/main/avaliacao_local_20260120_1336_per.py)
 
 The additional evaluation packages (metrics and utilities) are available in the K-QA repository at:  
