@@ -6,7 +6,7 @@ We evaluated a total of 16 language models variants obtained from the [Hugging F
 
 | ID | Family | Variant | Category | Link |
 |:---:|---|---|---|---|
-| 1 | **Qwen3-4B-Instruct-2507** | `Qwen3-4B-Instruct-2507-IQ2_S-2.34bpw.gguf` | General-Purpose | [View Model](https://huggingface.co/byteshape/Qwen3-4B-Instruct-2507-GGUF/resolve/main/Qwen3-4B-Instruct-2507-IQ2_S-2.34bpw.gguf?download=true) |
+| 1 | **Qwen3-4B-Instruct-2507** | `Qwen3-4B-Instruct-2507-IQ2_S-2.34bpw.gguf` | General-Purpose | [View Model](https://huggingface.co/byteshape/Qwen3-4B-Instruct-2507-GGUF) |
 | 2 | | `Qwen3-4B-Instruct-2507-Q3_K_S-3.45bpw.gguf` | General-Purpose | [View Model](https://huggingface.co/byteshape/Qwen3-4B-Instruct-2507-GGUF) |
 | 3 | | `Qwen3-4B-Instruct-2507-Q4_K_S-4.31bpw.gguf` | General-Purpose | [View Model](https://huggingface.co/byteshape/Qwen3-4B-Instruct-2507-GGUF) |
 | 4 | | `Qwen3-4B-Instruct-2507-Q5_K_S-4.74bpw.gguf` | General-Purpose | [View Model](https://huggingface.co/byteshape/Qwen3-4B-Instruct-2507-GGUF) |
