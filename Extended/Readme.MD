@@ -65,7 +65,7 @@ For the inference pipeline, we employed the llama.cpp server tool (version 6992)
   --timeout 600 \
   --max_tokens 256 \
   --max_concurrency 4 \
-  --gemini_api_key <your key>
+  --gemini_api_key (your key)
   
 - **Observations**: For each of the models selected on the Hugging Face Platform, perform steps 1 and 2, changing the GGUF file name of the model in each round.
 
