@@ -14,10 +14,10 @@ We evaluated a total of 16 language models variants obtained from the [Hugging F
 | 6 | | `falcon-7b-instruct.Q5_K_M.gguf` | Medical | [View Model](https://huggingface.co/mradermacher/falcon-7b-instruct-GGUF) |
 | 7 | | `falcon-7b-instruct.Q6_K.gguf` | Medical | [View Model](https://huggingface.co/mradermacher/falcon-7b-instruct-GGUF) |
 | 8 | | `falcon-7b-instruct.Q8_0.gguf` | Medical | [View Model](https://huggingface.co/mradermacher/falcon-7b-instruct-GGUF) |
-| 9 | **Granite-3.0-8B-Instruct ** | `medgemma-1.5-4b-it-UD-Q4_K_XL.gguf` | Medical | [View Model](https://huggingface.co/unsloth/medgemma-1.5-4b-it-GGUF) |
-| 10 | | `medgemma-1.5-4b-it-UD-Q5_K_XL.gguf` | Medical | [View Model](https://huggingface.co/unsloth/medgemma-1.5-4b-it-GGUF) |
-| 11 | | `medgemma-1.5-4b-it-UD-Q6_K_XL.gguf` | Medical | [View Model](https://huggingface.co/unsloth/medgemma-1.5-4b-it-GGUF) |
-| 12 | | `medgemma-1.5-4b-it-Q8_0.gguf` | Medical | [View Model](https://huggingface.co/unsloth/medgemma-1.5-4b-it-GGUF) |
+| 9 | **Granite-3.0-8B-Instruct** | `granite-3.0-8b-instruct-Q4_K_M.gguf` | Medical | [View Model](https://huggingface.co/bartowski/granite-3.0-8b-instruct-GGUF) |
+| 10 | | `granite-3.0-8b-instruct-Q5_K_M.gguf` | Medical | [View Model](https://huggingface.co/bartowski/granite-3.0-8b-instruct-GGUF) |
+| 11 | | `granite-3.0-8b-instruct-Q6_K_L.gguf` | Medical | [View Model](https://huggingface.co/bartowski/granite-3.0-8b-instruct-GGUF) |
+| 12 | | `granite-3.0-8b-instruct-Q8_0.gguf` | Medical | [View Model](https://huggingface.co/bartowski/granite-3.0-8b-instruct-GGUF) |
 | 13 | **Meta-Llama-3-8B** | `Meta-Llama-3-8B-Instruct.Q4_K_M.gguf` | Medical | [View Model](https://huggingface.co/QuantFactory/Meta-Llama-3-8B-Instruct-GGUF) |
 | 14 | | `Meta-Llama-3-8B-Instruct.Q5_K_M.gguf` | Medical | [View Model](https://huggingface.co/QuantFactory/Meta-Llama-3-8B-Instruct-GGUF) |
 | 15 | | `Meta-Llama-3-8B-Instruct.Q6_K.gguf` | Medical | [View Model](https://huggingface.co/QuantFactory/Meta-Llama-3-8B-Instruct-GGUF) |
