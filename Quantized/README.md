@@ -26,6 +26,10 @@ We evaluated a total of 16 language models variants obtained from the [Hugging F
 | 18 | | `Yi-1.5-9B-Chat-Q5_K_M.gguf` | Medical | [View Model](https://huggingface.co/second-state/Yi-1.5-9B-Chat-GGUF) |
 | 19 | | `Yi-1.5-9B-Chat-Q6_K.gguf` | Medical | [View Model](https://huggingface.co/second-state/Yi-1.5-9B-Chat-GGUF) |
 | 20 | | `Yi-1.5-9B-Chat-Q8_0.gguf` | Medical | [View Model](https://huggingface.co/second-state/Yi-1.5-9B-Chat-GGUF) |
+| 17 | **Llama-3.1-8B-UltraMedical** | `Llama-3.1-8B-UltraMedical.Q4_K_M.gguf` | Medical | [View Model](https://huggingface.co/mradermacher/Llama-3.1-8B-UltraMedical-GGUF) |
+| 18 | | `Llama-3.1-8B-UltraMedical.Q5_K_M.gguf` | Medical | [View Model](https://huggingface.co/mradermacher/Llama-3.1-8B-UltraMedical-GGUF) |
+| 19 | | `Llama-3.1-8B-UltraMedical.Q6_K.gguf` | Medical | [View Model](https://huggingface.co/mradermacher/Llama-3.1-8B-UltraMedical-GGUF) |
+| 20 | | `Llama-3.1-8B-UltraMedical.Q8_0.gguf` | Medical | [View Model](https://huggingface.co/mradermacher/Llama-3.1-8B-UltraMedical-GGUF) |
 
 
 
