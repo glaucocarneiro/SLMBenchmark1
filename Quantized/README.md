@@ -1,6 +1,6 @@
 # SLMBenchmark3
 
-We evaluated a total of 16 language models variants obtained from the [Hugging Face](https://huggingface.co/) platform. These variantes include four models familys, two general-purpose models familly and two domain-specific familly for the medical field.
+We evaluated a total of 28 variants of language models obtained from the [Hugging Face](https://huggingface.co/) platform. These variants include seven families of models for the medical domain.
 
 # Models Selected 
 
