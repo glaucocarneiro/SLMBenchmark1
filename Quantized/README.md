@@ -43,16 +43,39 @@ We used the dataset provided by the K-QA Benchmark project, which contains 201 q
 
 # Evaluation
 
-We used a Python-based evaluation script ("avaliacao_local_20260120_1336_per.py") to assess the performance of the selected variants. The script is publicly available at:  
-[Evaluation Script](https://github.com/glaucocarneiro/SLMBenchmark1/blob/main/avaliacao_local_20260120_1336_per.py)
+## Experimental Evaluation
 
-The additional evaluation packages (metrics and utilities) are available in the K-QA repository at:  
-[K-QA Evaluation Repository](https://github.com/Itaymanes/K-QA/tree/main/evaluation)
+We evaluated seven families of small language models (SLMs), encompassing
+28 variants quantized at 4–8 bits, using the same set of 201 questions
+from the K-QA dataset.
 
-The evaluation was conducted using the following metrics:
+An automated Python-based evaluation pipeline was employed to assess
+response quality. GPT-5.6-Sol served as an external judge, applying
+Natural Language Inference (NLI) to classify semantic relationships
+between generated responses and expert-annotated reference
+recommendations as entailment, contradiction, or neutrality.
 
-- **Hallucination Rate Metric**: measures the frequency at which the model generates incorrect or non-factual information not supported by the reference data.
-- **Comprehensiveness Metric**: evaluates how completely the model’s response covers the expected information in the reference answer.
+### Evaluation Metrics
+
+Response quality was assessed using two complementary metrics:
+
+- **Hallucination Rate (Hall.):** quantifies the proportion of
+  reference recommendations contradicted by the generated responses.
+
+- **Comprehensiveness (Comp.):** measures the extent to which
+  generated responses cover essential reference recommendations.
+
+Together, these metrics enable a standardized comparative assessment
+of response quality across model families and quantization levels.
+
+### Code Availability and Reproducibility
+
+To support experimental reproducibility and methodological
+transparency, the evaluation script and supporting utilities
+are publicly available:
+
+- [Python Evaluation Script](https://github.com/glaucocarneiro/SLMBenchmark1/blob/main/avaliacao_local_20260120_1336_per.py)
+- [K-QA Evaluation Framework](https://github.com/Itaymanes/K-QA/tree/main/evaluation)
 
 # Local Assessment Environment
 
