@@ -10,11 +10,11 @@ We evaluated a total of 16 language models variants obtained from the [Hugging F
 | 2 | | `base-7b-v0.2.Q5_K_M.gguf` | Medical | [View Model](https://huggingface.co/QuantFactory/internistai-base-7b-v0.2-GGUF) |
 | 3 | | `base-7b-v0.2.Q6_K.gguf` | Medical | [View Model](https://huggingface.co/QuantFactory/internistai-base-7b-v0.2-GGUF) |
 | 4 | | `base-7b-v0.2.Q8_0.gguf` | Medical | [View Model](https://huggingface.co/QuantFactory/internistai-base-7b-v0.2-GGUF) |
-| 5 | **Falcon-7B-Instruct** | `falcon-7b-instruct.Q4_K_M.gguf` | Medical | [View Model](https://huggingface.co/QuantFactory/HuatuoGPT-o1-7B-GGUF) |
-| 6 | | `falcon-7b-instruct.Q5_K_M.gguf` | Medical | [View Model](https://huggingface.co/QuantFactory/HuatuoGPT-o1-7B-GGUF) |
-| 7 | | `falcon-7b-instruct.Q6_K.gguf` | Medical | [View Model](https://huggingface.co/QuantFactory/HuatuoGPT-o1-7B-GGUF) |
-| 8 | | `falcon-7b-instruct.Q8_0.gguf` | Medical | [View Model](https://huggingface.co/QuantFactory/HuatuoGPT-o1-7B-GGUF) |
-| 9 | **medgemma-1.5-4b-it** | `medgemma-1.5-4b-it-UD-Q4_K_XL.gguf` | Medical | [View Model](https://huggingface.co/unsloth/medgemma-1.5-4b-it-GGUF) |
+| 5 | **Falcon-7B-Instruct** | `falcon-7b-instruct.Q4_K_M.gguf` | Medical | [View Model](https://huggingface.co/mradermacher/falcon-7b-instruct-GGUF) |
+| 6 | | `falcon-7b-instruct.Q5_K_M.gguf` | Medical | [View Model](https://huggingface.co/mradermacher/falcon-7b-instruct-GGUF) |
+| 7 | | `falcon-7b-instruct.Q6_K.gguf` | Medical | [View Model](https://huggingface.co/mradermacher/falcon-7b-instruct-GGUF) |
+| 8 | | `falcon-7b-instruct.Q8_0.gguf` | Medical | [View Model](https://huggingface.co/mradermacher/falcon-7b-instruct-GGUF) |
+| 9 | **Granite-3.0-8B-Instruct ** | `medgemma-1.5-4b-it-UD-Q4_K_XL.gguf` | Medical | [View Model](https://huggingface.co/unsloth/medgemma-1.5-4b-it-GGUF) |
 | 10 | | `medgemma-1.5-4b-it-UD-Q5_K_XL.gguf` | Medical | [View Model](https://huggingface.co/unsloth/medgemma-1.5-4b-it-GGUF) |
 | 11 | | `medgemma-1.5-4b-it-UD-Q6_K_XL.gguf` | Medical | [View Model](https://huggingface.co/unsloth/medgemma-1.5-4b-it-GGUF) |
 | 12 | | `medgemma-1.5-4b-it-Q8_0.gguf` | Medical | [View Model](https://huggingface.co/unsloth/medgemma-1.5-4b-it-GGUF) |
