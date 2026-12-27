@@ -6,10 +6,10 @@ We evaluated a total of 16 language models variants obtained from the [Hugging F
 
 | ID | Family | Variant | Category | Link |
 |:---:|---|---|---|---|
-| 1 | **InternistAI-7B-v0.2** | `Qwen3-4B-Instruct-2507-IQ2_S-2.34bpw.gguf` | General-Purpose | [View Model](https://huggingface.co/byteshape/Qwen3-4B-Instruct-2507-GGUF) |
-| 2 | | `Qwen3-4B-Instruct-2507-Q3_K_S-3.45bpw.gguf` | General-Purpose | [View Model](https://huggingface.co/byteshape/Qwen3-4B-Instruct-2507-GGUF) |
-| 3 | | `Qwen3-4B-Instruct-2507-Q4_K_S-4.31bpw.gguf` | General-Purpose | [View Model](https://huggingface.co/byteshape/Qwen3-4B-Instruct-2507-GGUF) |
-| 4 | | `Qwen3-4B-Instruct-2507-Q5_K_S-4.74bpw.gguf` | General-Purpose | [View Model](https://huggingface.co/byteshape/Qwen3-4B-Instruct-2507-GGUF) |
+| 1 | **InternistAI-7B-v0.2** | `base-7b-v0.2.Q4_K_M.gguf` | General-Purpose | [View Model](https://huggingface.co/byteshape/Qwen3-4B-Instruct-2507-GGUF) |
+| 2 | | `base-7b-v0.2.Q5_K_M.gguf` | General-Purpose | [View Model](https://huggingface.co/byteshape/Qwen3-4B-Instruct-2507-GGUF) |
+| 3 | | `base-7b-v0.2.Q6_K.gguf` | General-Purpose | [View Model](https://huggingface.co/byteshape/Qwen3-4B-Instruct-2507-GGUF) |
+| 4 | | `base-7b-v0.2.Q8_0.gguf` | General-Purpose | [View Model](https://huggingface.co/byteshape/Qwen3-4B-Instruct-2507-GGUF) |
 | 5 | **HuatuoGPT-o1-7B** | `HuatuoGPT-o1-7B.Q4_K_M.gguf` | Medical | [View Model](https://huggingface.co/QuantFactory/HuatuoGPT-o1-7B-GGUF) |
 | 6 | | `HuatuoGPT-o1-7B.Q5_K_M.gguf` | Medical | [View Model](https://huggingface.co/QuantFactory/HuatuoGPT-o1-7B-GGUF) |
 | 7 | | `HuatuoGPT-o1-7B.Q6_K.gguf` | Medical | [View Model](https://huggingface.co/QuantFactory/HuatuoGPT-o1-7B-GGUF) |
