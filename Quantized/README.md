@@ -30,10 +30,10 @@ We evaluated a total of 16 language models variants obtained from the [Hugging F
 | 22 | | `Llama-3.1-8B-UltraMedical.Q5_K_M.gguf` | Medical | [View Model](https://huggingface.co/mradermacher/Llama-3.1-8B-UltraMedical-GGUF) |
 | 23 | | `Llama-3.1-8B-UltraMedical.Q6_K.gguf` | Medical | [View Model](https://huggingface.co/mradermacher/Llama-3.1-8B-UltraMedical-GGUF) |
 | 24 | | `Llama-3.1-8B-UltraMedical.Q8_0.gguf` | Medical | [View Model](https://huggingface.co/mradermacher/Llama-3.1-8B-UltraMedical-GGUF) |
-| 21 | **MMedS-Llama-3-8B** | `MMedS-Llama-3-8B.Q4_K_M.gguf` | Medical | [View Model](https://huggingface.co/mradermacher/MMedS-Llama-3-8B-GGUF) |
-| 22 | | `MMedS-Llama-3-8B.Q5_K_M.gguf` | Medical | [View Model](https://huggingface.co/mradermacher/MMedS-Llama-3-8B-GGUF) |
-| 23 | | `MMedS-Llama-3-8B.Q6_K.gguf` | Medical | [View Model](https://huggingface.co/mradermacher/MMedS-Llama-3-8B-GGUF) |
-| 24 | | `MMedS-Llama-3-8B.Q8_0.gguf` | Medical | [View Model](https://huggingface.co/mradermacher/MMedS-Llama-3-8B-GGUF) |
+| 25 | **MMedS-Llama-3-8B** | `MMedS-Llama-3-8B.Q4_K_M.gguf` | Medical | [View Model](https://huggingface.co/mradermacher/MMedS-Llama-3-8B-GGUF) |
+| 26 | | `MMedS-Llama-3-8B.Q5_K_M.gguf` | Medical | [View Model](https://huggingface.co/mradermacher/MMedS-Llama-3-8B-GGUF) |
+| 27 | | `MMedS-Llama-3-8B.Q6_K.gguf` | Medical | [View Model](https://huggingface.co/mradermacher/MMedS-Llama-3-8B-GGUF) |
+| 28 | | `MMedS-Llama-3-8B.Q8_0.gguf` | Medical | [View Model](https://huggingface.co/mradermacher/MMedS-Llama-3-8B-GGUF) |
 
 
 # Dataset
