@@ -22,6 +22,12 @@ We evaluated a total of 16 language models variants obtained from the [Hugging F
 | 14 | | `m1-7B-1K.Q5_K_M.gguf` | Medical | [View Model](https://huggingface.co/mradermacher/m1-7B-1K-GGUF) |
 | 15 | | `m1-7B-1K.Q6_K.gguf` | Medical | [View Model](https://huggingface.co/mradermacher/m1-7B-1K-GGUF) |
 | 16 | | `m1-7B-1K.Q8_0.gguf` | Medical | [View Model](https://huggingface.co/mradermacher/m1-7B-1K-GGUF) |
+| 17 | **Yi-1.5-9B-Chat** | `m1-7B-1K.Q4_K_M.gguf` | Medical | [View Model](https://huggingface.co/second-state/Yi-1.5-9B-Chat-GGUF) |
+| 18 | | `m1-7B-1K.Q5_K_M.gguf` | Medical | [View Model](https://huggingface.co/second-state/Yi-1.5-9B-Chat-GGUF) |
+| 19 | | `m1-7B-1K.Q6_K.gguf` | Medical | [View Model](https://huggingface.co/second-state/Yi-1.5-9B-Chat-GGUF) |
+| 20 | | `m1-7B-1K.Q8_0.gguf` | Medical | [View Model](https://huggingface.co/second-state/Yi-1.5-9B-Chat-GGUF) |
+
+
 
 # Dataset
 
