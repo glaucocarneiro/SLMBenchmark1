@@ -10,10 +10,10 @@ We evaluated a total of 16 language models variants obtained from the [Hugging F
 | 2 | | `base-7b-v0.2.Q5_K_M.gguf` | General-Purpose | [View Model](https://huggingface.co/byteshape/Qwen3-4B-Instruct-2507-GGUF) |
 | 3 | | `base-7b-v0.2.Q6_K.gguf` | General-Purpose | [View Model](https://huggingface.co/byteshape/Qwen3-4B-Instruct-2507-GGUF) |
 | 4 | | `base-7b-v0.2.Q8_0.gguf` | General-Purpose | [View Model](https://huggingface.co/byteshape/Qwen3-4B-Instruct-2507-GGUF) |
-| 5 | **Falcon-7B-Instruct** | `HuatuoGPT-o1-7B.Q4_K_M.gguf` | Medical | [View Model](https://huggingface.co/QuantFactory/HuatuoGPT-o1-7B-GGUF) |
-| 6 | | `HuatuoGPT-o1-7B.Q5_K_M.gguf` | Medical | [View Model](https://huggingface.co/QuantFactory/HuatuoGPT-o1-7B-GGUF) |
-| 7 | | `HuatuoGPT-o1-7B.Q6_K.gguf` | Medical | [View Model](https://huggingface.co/QuantFactory/HuatuoGPT-o1-7B-GGUF) |
-| 8 | | `HuatuoGPT-o1-7B.Q8_0.gguf` | Medical | [View Model](https://huggingface.co/QuantFactory/HuatuoGPT-o1-7B-GGUF) |
+| 5 | **Falcon-7B-Instruct** | `falcon-7b-instruct.Q4_K_M.gguf` | Medical | [View Model](https://huggingface.co/QuantFactory/HuatuoGPT-o1-7B-GGUF) |
+| 6 | | `falcon-7b-instruct.Q5_K_M.gguf` | Medical | [View Model](https://huggingface.co/QuantFactory/HuatuoGPT-o1-7B-GGUF) |
+| 7 | | `falcon-7b-instruct.Q6_K.gguf` | Medical | [View Model](https://huggingface.co/QuantFactory/HuatuoGPT-o1-7B-GGUF) |
+| 8 | | `falcon-7b-instruct.Q8_0.gguf` | Medical | [View Model](https://huggingface.co/QuantFactory/HuatuoGPT-o1-7B-GGUF) |
 | 9 | **medgemma-1.5-4b-it** | `medgemma-1.5-4b-it-UD-Q4_K_XL.gguf` | Medical | [View Model](https://huggingface.co/unsloth/medgemma-1.5-4b-it-GGUF) |
 | 10 | | `medgemma-1.5-4b-it-UD-Q5_K_XL.gguf` | Medical | [View Model](https://huggingface.co/unsloth/medgemma-1.5-4b-it-GGUF) |
 | 11 | | `medgemma-1.5-4b-it-UD-Q6_K_XL.gguf` | Medical | [View Model](https://huggingface.co/unsloth/medgemma-1.5-4b-it-GGUF) |
