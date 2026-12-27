@@ -18,10 +18,10 @@ We evaluated a total of 16 language models variants obtained from the [Hugging F
 | 10 | | `granite-3.0-8b-instruct-Q5_K_M.gguf` | Medical | [View Model](https://huggingface.co/bartowski/granite-3.0-8b-instruct-GGUF) |
 | 11 | | `granite-3.0-8b-instruct-Q6_K_L.gguf` | Medical | [View Model](https://huggingface.co/bartowski/granite-3.0-8b-instruct-GGUF) |
 | 12 | | `granite-3.0-8b-instruct-Q8_0.gguf` | Medical | [View Model](https://huggingface.co/bartowski/granite-3.0-8b-instruct-GGUF) |
-| 13 | **Meta-Llama-3-8B** | `Meta-Llama-3-8B-Instruct.Q4_K_M.gguf` | Medical | [View Model](https://huggingface.co/QuantFactory/Meta-Llama-3-8B-Instruct-GGUF) |
-| 14 | | `Meta-Llama-3-8B-Instruct.Q5_K_M.gguf` | Medical | [View Model](https://huggingface.co/QuantFactory/Meta-Llama-3-8B-Instruct-GGUF) |
-| 15 | | `Meta-Llama-3-8B-Instruct.Q6_K.gguf` | Medical | [View Model](https://huggingface.co/QuantFactory/Meta-Llama-3-8B-Instruct-GGUF) |
-| 16 | | `Meta-Llama-3-8B-Instruct.Q8_0.gguf` | Medical | [View Model](https://huggingface.co/QuantFactory/Meta-Llama-3-8B-Instruct-GGUF) |
+| 13 | **M1-7B-1K** | `m1-7B-1K.Q4_K_M.gguf` | Medical | [View Model](https://huggingface.co/mradermacher/m1-7B-1K-GGUF) |
+| 14 | | `m1-7B-1K.Q5_K_M.gguf` | Medical | [View Model](https://huggingface.co/mradermacher/m1-7B-1K-GGUF) |
+| 15 | | `m1-7B-1K.Q6_K.gguf` | Medical | [View Model](https://huggingface.co/mradermacher/m1-7B-1K-GGUF) |
+| 16 | | `m1-7B-1K.Q8_0.gguf` | Medical | [View Model](https://huggingface.co/mradermacher/m1-7B-1K-GGUF) |
 
 # Dataset
 
